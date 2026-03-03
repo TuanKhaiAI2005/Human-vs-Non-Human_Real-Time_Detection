@@ -1,0 +1,34 @@
+Overview
+
+This project implements a real-time human detection system trained on a dataset of 50,000 images using transfer learning (MobileNetV2).
+
+The system detects motion from camera input, classifies regions as human or not_human, and automatically records video when a human is detected.
+
+Validation Accuracy: ~97%
+
+Train the Model
+
+Run:
+
+python train.py
+The trained model will be saved in:
+
+model/
+
+Features:
+
+Motion-based ROI extraction
+
+Real-time classification
+
+Bounding box smoothing
+
+Auto video recording when human detected
+
+Event logging
+
+Notes
+
+CUDA will be used automatically if available.
+
+Recommended resolution: 640x480 or lower for smoother performance.
